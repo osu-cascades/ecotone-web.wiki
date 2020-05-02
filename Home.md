@@ -1,6 +1,6 @@
 ![ecotone banner image](https://i.imgur.com/lBXgP6I.png)
 
-# Welcome to the Ecotone-web Wiki!
+# Welcome to the Ecotone-web User Wiki!
 
 Welcome to the Ecotone-web user guide! Choose one of the following topics to learn more about how to use the Ecotone-web platform.
 
