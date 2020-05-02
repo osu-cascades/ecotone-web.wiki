@@ -2,7 +2,7 @@
 
 # Reporting a Bug or Requesting a Feature
 
-If you would like to report a bug with the web application, please do so by [creating an issue on GitHub](https://github.com/osu-cascades/ecotone-web/issues?q=is:issue%20is:open%20sort:updated-desc).  See the following screen captures for instructions on opening an issue. Please see the template for opening an issue and the code of conduct at the bottom of this document.
+If you would like to report a bug with the web application, please do so by [creating an issue on GitHub](https://github.com/osu-cascades/ecotone-web/issues?q=is:issue%20is:open%20sort:updated-desc).  See the following screen captures for instructions on opening an issue. Please consider using the template for opening an issue and view the code of conduct at the bottom of this document.
 
 ![screen capture with arrows indicating steps](https://i.imgur.com/6DEjtOX.png)
 
@@ -16,7 +16,7 @@ When reporting a bug, please consider using the following template to help artic
 **Environment**
 
 -   OS: [e.g. Windows/Linux etc...]
--   Browser: [e.g. Firefox/Chrome...]
+-   Browser: [e.g. Firefox/Chrome etc...]
 
 **To Reproduce**  Steps to reproduce the behavior:
 
