@@ -8,7 +8,5 @@ To view or create biological reports, click "Biological Samples" on the navigati
 
 ![screen capture with arrows indicating steps](https://i.imgur.com/HcypFMm.png)
 
-Editing your own biodiversity reports requires you to navigate to your profile:
-
 ![screen capture with arrows indicating steps](https://i.imgur.com/9QHblot.png)
 
