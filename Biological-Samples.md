@@ -2,7 +2,7 @@
 
 # Biological Samples
 
-Biological samples is a functionality designed to input specific plant sample.
+Biological samples allows you to input specific plant samples.
 
 To view or create biological reports, click "Biological Samples" on the navigation bar, and select the correct biological specimen from the dropdown.
 
