@@ -1,0 +1,1 @@
+Plot information can be accessed by clicking the "plots" navigation item on the top bar.
