@@ -1,0 +1,1 @@
+Plant information can be accessed by clicking the "plants" navigation item on the top bar.
